@@ -169,17 +169,15 @@ Confidence: 55%
 }
 ```
 
-## 🎓 How It Helps Kaushik
+## 💡 Use Cases
 
-As a fraud detection scientist at Walmart, this tool directly supports:
+1. **Returns & Refund Fraud** - Validate receipt authenticity for return claims
+2. **Receipt Tampering Detection** - Mathematical validation catches altered totals
+3. **Batch Audit Processing** - Process thousands of receipts for compliance analysis
+4. **ML Model Training** - Export structured JSON for fraud detection pipelines
+5. **Expense & Reimbursement** - Verify business expense receipts automatically
 
-1. **Returns Fraud Analysis** - Quickly validate if returned item receipts are legitimate or altered
-2. **Receipt Tampering Detection** - Mathematical validation catches photoshopped totals
-3. **Batch Processing** - Process thousands of receipts for pattern analysis
-4. **ML Pipeline Integration** - Export structured JSON for training fraud detection models
-5. **Research & Prototyping** - Quick receipt analysis during fraud investigation research
-
-**Real-world scenario:** Customer returns $200 TV with a receipt. This tool instantly validates if the receipt totals are mathematically sound, checks for anomalies, and flags suspicious patterns - all before processing the return.
+**Example scenario:** A customer initiates a high-value return with receipt documentation. This tool instantly validates mathematical consistency, detects anomalies, and flags suspicious patterns before processing.
 
 ## 🔬 Fraud Detection Checks
 
@@ -266,8 +264,3 @@ Suggestions and improvements welcome! This tool is designed for fraud research a
 ## 📝 License
 
 MIT License - Free to use for research, commercial, and fraud detection purposes.
-
----
-
-**Built by Mushy ✨ for Kaushik**  
-*Part of the Nightly Builder series - Computer Vision Wednesday*
